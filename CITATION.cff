@@ -15,7 +15,7 @@ authors:
   - family-names: "Loparo"
     given-names: "Kenneth A."
     affiliation: "Case Western Reserve University"
-title: "WAAM Logger: An Auditable Data Infrastructure for Single-Bead Wire Arc Additive Manufacturing"
+title: "Evidence-Tiered Auditing and Condition-Disjoint Benchmarking of Single-Bead Wire Arc Additive Manufacturing Records: The WAAM Logger Framework"
 version: 1.0.1
 doi: "10.5281/zenodo.25532086"
 date-released: 2026-12-22
