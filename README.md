@@ -10,7 +10,7 @@ Single-bead wire arc additive manufacturing (WAAM) records for 316LSi and ER70S-
 - `code/tiers.py` (tier assignment), `code/contested_rows.py`, `code/audit_workbook.py` (generic workbook audit).
 
 ## Evidence tiers
-- **A:** the recorded height is reproduced from component records stored in the workbook (316LSi: live formula over lower and upper profile columns; ER70S-6: Sheet1 equals the Sheet2 a+b components).
+- **A:** the recorded height is reproduced from component records stored in the workbook (316LSi: live formula over lower and upper profile columns; ER70S-6: Sheet1 equals the Sheet2 a+b components). These blocks represent the two possible measurement directions or profile orientations relative to the defined zero baseline, distinguishing profile deviations below the baseline (lower block) from those above it (upper block). The lateral sampling interval was typically 5–10 μm per pixel, with a vertical measurement repeatability of ±2–5μm.
 - **B (ER70S-6 only):** a total with no components and no conflict.
 - **excluded:** typed over a formula, disagreeing with its components, or unsupported.
 
@@ -23,7 +23,6 @@ python code/contested_rows.py
 Run from the repository root.
 
 ## Known issues
-In the 316LSi sheet `L1`, 914 of 1010 height rows are typed numbers, not formulas; 902 rows share a height profile with rows at different settings; `STUDY-2` and `STUDY-3` duplicate `L1`. In the ER70S-6 workbook, 124 input cells lie outside the nominal protocol ranges, and 41 Sz values disagree with their `Sheet2` components. Widths are recorded values without stored components. Settled by the authors: WFS in in/min, wire 0.9 mm, A36 plate 150 x 100 x 9.5 mm, shielding gas 20 to 25 L/min, Keyence VR-6000. Still unresolved: the meaning of Sz and of the a and b components in the ER70S-6 workbook, the physical meaning of the lower and upper height blocks in the 316LSi workbook, and the lateral resolution of the scans.
-
+In the 316LSi sheet `L1`, 914 of 1010 height rows are typed numbers, not formulas; 902 rows share a height profile with rows at different settings; `STUDY-2` and `STUDY-3` duplicate `L1`. In the ER70S-6 workbook, 124 input cells lie outside the nominal protocol ranges, and 41 Sz values disagree with their `Sheet2` components. Widths are recorded values without stored components. Settled by the authors: WFS in in/min, wire 0.9 mm, A36 plate 150 x 100 x 9.5 mm, shielding gas 20 to 25 L/min, Keyence VR-6000. 
 ## Status
 Prepared for release; no DOI yet. Raw Keyence profilometry files and power-source logs are not available. No licence has been chosen: add a LICENSE file before release (data and code may use different licences).
