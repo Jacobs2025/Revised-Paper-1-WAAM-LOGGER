@@ -67,4 +67,4 @@ No licence has been selected. A suitable LICENSE file should be added before pub
 
 ## Citation
 
-Jacobs2025. WAAM Logger: An Auditable Data Infrastructure for Single-Bead Wire Arc Additive Manufacturing. Zenodo. https://doi.org/10.5281/zenodo.25532086
+Ebika, B., Ramasamy, V., Lewandowski, J., & Loparo, K. A. Evidence-Tiered Auditing and Condition-Disjoint Benchmarking of Single-Bead Wire Arc Additive Manufacturing Records: The WAAM Logger Framework. Unpublished manuscript, Case Western Reserve University, Cleveland, OH, USA. Zenodo. https://doi.org/10.5281/zenodo.25532086
