@@ -61,10 +61,10 @@ Run from the repository root.
 
 ## Release Status and Licensing
 
-The dataset has been prepared for public release. A DOI has not yet been assigned.
+The dataset has been prepared for public release with DOI 10.5281/zenodo.25532086
 
 No licence has been selected. A suitable LICENSE file should be added before publication. Separate licences may be specified for the dataset and accompanying source code.
 
 ## Citation
 
-A formal citation will be provided following repository publication and DOI assignment.
+Jacobs2025. WAAM Logger: An Auditable Data Infrastructure for Single-Bead Wire Arc Additive Manufacturing. Zenodo. https://doi.org/10.5281/zenodo.25532086
