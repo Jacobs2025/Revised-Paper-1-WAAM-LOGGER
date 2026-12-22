@@ -1,9 +1,24 @@
-cff-version: 1.0.1
-message: "If you use this dataset, please cite it."
-title: "WAAM-Datasets: single-bead WAAM workbooks, evidence tiers and audit"
+
+cff-version: 1.2.0
+message: "If you use this research software, dataset, or associated framework, please cite it as follows."
+type: software
 authors:
-Ebika, B., Ramasamy, V., Lewandowski, J., & Loparo, K. A. *Evidence-Tiered Auditing and Condition-Disjoint Benchmarking of Single-Bead Wire Arc Additive Manufacturing Records: The WAAM Logger Framework.* Unpublished manuscript, Case Western Reserve University, Cleveland, OH, USA.
+  - family-names: "Ebika"
+    given-names: "Bathlomew"
+    affiliation: "Case Western Reserve University"
+  - family-names: "Ramasamy"
+    given-names: "Vishnu"
+    affiliation: "Case Western Reserve University"
+  - family-names: "Lewandowski"
+    given-names: "John"
+    affiliation: "Case Western Reserve University"
+  - family-names: "Loparo"
+    given-names: "Kenneth A."
+    affiliation: "Case Western Reserve University"
+title: "WAAM Logger: An Auditable Data Infrastructure for Single-Bead Wire Arc Additive Manufacturing"
+version: 1.0.1
+doi: "10.5281/zenodo.25532086"
+date-released: 2026-12-22
+url: "https://github.com/Jacobs2025/WAAM-Logger"
+abstract: "An auditable data infrastructure for single-bead Wire Arc Additive Manufacturing (WAAM), supporting evidence-tiered data organisation, data-integrity screening, and condition-disjoint benchmarking."
 
-**Repository DOI:** https://doi.org/10.5281/zenodo.25532086
-
-**Corresponding author:** Bathlomew Ebika (bae54@case.edu)
