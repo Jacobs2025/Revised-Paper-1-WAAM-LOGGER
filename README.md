@@ -25,7 +25,7 @@ The profilometry data were acquired using a Keyence VR-6000 system. The typical 
 
 Width is reported as the half-height width (W2), based on the recorded workbook values; corresponding component-level measurements are not available.
 
-Data Integrity and Known Limitations
+## Data Integrity and Known Limitations
 
 The source workbooks contain inconsistencies that are retained and documented rather than silently corrected.
 
