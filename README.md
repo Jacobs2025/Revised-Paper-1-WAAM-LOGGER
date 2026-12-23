@@ -63,7 +63,9 @@ Run from the repository root.
 
 The dataset has been prepared for public release with DOI 10.5281/zenodo.25532086
 
-No licence has been selected. A suitable LICENSE file should be added before publication. Separate licences may be specified for the dataset and accompanying source code.
+The repository is publicly available under the [Apache License 2.0]LICENSE. The licence permits use, modification, and redistribution subject to its applicable terms and conditions.
+
+Original Keyence profilometry files and power-source logs were not available to the authors and are therefore not included in this repository.
 
 ## Citation
 
